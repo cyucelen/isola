@@ -329,6 +329,7 @@ case.
 | `isola destroy`         | Stop the current worktree's services, drop its database, delete its logs and state (`--keep-logs` keeps logs) |
 | `isola ls`              | List all worktrees, services, ports, status, and URLs                                        |
 | `isola logs [worktree]` | Tail a worktree's service logs                                                               |
+| `isola open [service]`  | Open the current worktree's service in the browser (`--print` prints the URL instead)       |
 | `isola accessory`       | Manage per-worktree databases: `ls` (`--json`), `up`, `reset`, `drop`                        |
 | `isola dash`            | Open the interactive TUI dashboard                                                           |
 | `isola proxy start`     | Start the machine-wide reverse proxy (auto-started by `up`)                                  |
